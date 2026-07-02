@@ -17,7 +17,7 @@ while running:
     
 
     screen.fill((50, 50, 50))  # 玩家B改成灰色背景
-    font = pygame.font.Font(None, 36)
+    font = pygame.font.Font("msyh.ttc", 36)
     text = font.render("合作游戏", True, (255,255,255))
     screen.blit(text, (10, 10)) # 玩家B加上标题
 
