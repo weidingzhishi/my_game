@@ -15,7 +15,12 @@ while running:
     if keys[pygame.K_UP]: player_y -= 10
     if keys[pygame.K_DOWN]: player_y += 10
     
-    screen.fill((0, 0, 0))
+
+    screen.fill((50, 50, 50))  # 玩家B改成灰色背景
+    font = pygame.font.Font(None, 36)
+    text = font.render("合作游戏", True, (255,255,255))
+    screen.blit(text, (10, 10)) # 玩家B加上标题
+
     pygame.draw.rect(screen, (255,0,0), (player_x, player_y, 50, 50))
     pygame.display.flip()
     clock.tick(60)
